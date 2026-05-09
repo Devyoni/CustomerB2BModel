@@ -1,0 +1,7 @@
+_name: CRM
+_type: Publisher
+_package: CustomerB2B.entities.Customer.publishers
+label: CRM
+active: true
+code: CRM
+color: md:red

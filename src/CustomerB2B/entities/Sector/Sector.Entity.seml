@@ -1,0 +1,39 @@
+_package: CustomerB2B.entities.Sector
+_type: Entity
+_name: Sector
+label: Sector
+pluralLabel: Sectors
+entityType: BASIC
+physicalTableName: SECTOR
+iconUrl: images://mdi/book.svg
+description: ""
+documentation: ""
+historizeGolden: false
+historizeMaster: false
+enableDelete: true
+attributes:
+  - _type: EntityAttribute
+    _name: SectorID
+    label: Sector ID
+    physicalName: SECTOR_ID
+    dataType: String
+    length: 12
+    mandatory: true
+    searchable: true
+  - _type: EntityAttribute
+    _name: SectorName
+    label: Sector Name
+    physicalName: SECTOR_NAME
+    dataType: String
+    length: 128
+    mandatory: true
+    mandatoryValidationScope: PRE_CONSO
+    searchable: true
+    
+    
+
+sourceIdGeneration:
+  mode: MANUAL
+  startWith: 1
+
+primaryKey: CustomerB2B.entities.Sector.Sector.SectorID

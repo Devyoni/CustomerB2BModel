@@ -1,0 +1,12 @@
+_package: CustomerB2B.entities.Customer.survivorship_rules
+_name: CustomerNameRule
+_type: StandardSurvivorshipRule
+entity: CustomerB2B.entities.Customer.Customer
+label: Customer Name Rule
+consolidationSkipNulls: false
+defaultRule: false
+attributes:
+  - attributeName: CustomerName
+consolidationStrategy: MOST_FREQUENT_VALUE
+consolidationOrderByExpression: UpdateDate DESC
+overrideStrategy: UNTIL_NEXT_USER_CHANGE

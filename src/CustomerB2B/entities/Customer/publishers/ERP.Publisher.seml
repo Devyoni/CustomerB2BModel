@@ -1,0 +1,7 @@
+_name: ERP
+_type: Publisher
+_package: CustomerB2B.entities.Customer.publishers
+label: ERP
+active: true
+code:  ERP
+color: md:green

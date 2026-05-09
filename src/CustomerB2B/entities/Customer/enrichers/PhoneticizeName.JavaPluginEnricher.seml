@@ -1,0 +1,23 @@
+_name: PhoneticizeName
+_type: JavaPluginEnricher
+_package: CustomerB2B.entities.Customer.enrichers
+entity: CustomerB2B.entities.Customer.Customer
+label: Phoneticize Name
+description: Phoneticizes the name of the customer using the Double Metaphone algorithm
+condition: 'NormalizedName IS NOT NULL'
+enricherExecutionScope: PRE_CONSO
+afterEnrichers: CustomerB2B.entities.Customer.enrichers.RemovePunctuation
+numberOfRetry: 0
+onErrorBehavior: FAIL_JOB
+pluginId: com.semarchy.engine.plugins.convergence.text
+processingBatchSize: 1
+threadPoolSize: 1
+pluginParams:
+  - paramName: PARAM_TRANSFO_TYPE
+    value: PHONETIC DOUBLEMETAPHONE
+pluginInputs:
+  - inputName: IN_TEXT
+    expression: NormalizedName
+pluginOutputs:
+  - attributeName: PhoneticName
+    outputName: OUT_TRANSFORMED_TEXT

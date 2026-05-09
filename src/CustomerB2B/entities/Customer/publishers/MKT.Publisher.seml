@@ -1,0 +1,7 @@
+_name: MKT
+_type: Publisher
+_package: CustomerB2B.entities.Customer.publishers
+label: MKT
+active: true
+code:  MKT
+color: md:blue
